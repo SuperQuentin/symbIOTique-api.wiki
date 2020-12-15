@@ -1,5 +1,7 @@
 # Sequence diagram
 
+![diagram](https://i.imgur.com/NoPEN2i.png)
+
 ```
 title Symbiotique
 
